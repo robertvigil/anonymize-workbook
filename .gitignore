@@ -1,0 +1,22 @@
+# Ignore everything, then allow only the files meant to be published.
+# This keeps workbooks out of the repo: their map_ sheets can reverse
+# the anonymization.
+/*
+
+!/.gitignore
+!/README.md
+!/LICENSE
+!/GenerateMaps.ts
+!/AnonymizeWorkbook.ts
+!/RestoreWorkbook.ts
+!/ToggleMaps.ts
+
+# The exceptions: a worked example built from public sample data.
+# The master includes its map_ sheets on purpose, so people can try it.
+!/examples/
+/examples/*
+!/examples/northwind-master.xlsx
+!/examples/northwind-shared.xlsx
+!/screenshots/
+/screenshots/*
+!/screenshots/*.png
